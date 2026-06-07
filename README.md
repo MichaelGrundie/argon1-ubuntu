@@ -1,7 +1,7 @@
 <h1 align="center">
   <img src=".github/argononecase.jpg" alt="Argon Fan Controller" width="256" />
   <br />
-  Argon Fan Controller
+  Argon Fan Controller (Updated for Ubuntu 26.04)
 </h1>
 
 <p align="center"><b>Argon Fan HAT / Argon ONE Case Fan Controller for Ubuntu</b></p>
