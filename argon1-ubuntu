@@ -30,9 +30,9 @@ fi
 
 daemonname="argononed"
 powerbuttonscript="/usr/local/bin/${daemonname}"
-shutdownscript="/lib/systemd/system-shutdown/${daemonname}-poweroff"
+shutdownscript="/usr/lib/systemd/system-shutdown/${daemonname}-poweroff"
 daemonconfigfile="/etc/${daemonname}.conf"
-daemonfanservice="/lib/systemd/system/${daemonname}.service"
+daemonfanservice="/usr/lib/systemd/system/${daemonname}.service"
 
 # Display help usage
 function usage () {
@@ -57,7 +57,7 @@ function config_argonone() {
 }
 
 function install_argonone() {
-    apt install -y python3-rpi.gpio python3-smbus i2c-tools
+    apt install -y python3-rpi-lgpio python3-smbus i2c-tools
 
     if [ ! -f "${daemonconfigfile}" ]; then
         # Generate config file for fan speed
