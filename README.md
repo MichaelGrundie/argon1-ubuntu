@@ -1,7 +1,18 @@
+# Argon ONE Ubuntu (Ubuntu 26.04+ Fork)
+
+> [!NOTE]
+> This repository is a fork of the original (now archived) project by [Martin Wimpress (wimpysworld)](https://github.com/wimpysworld/argon1-ubuntu). 
+> 
+> **Why this fork exists:** The original project was archived and relies on deprecated Python libraries (`RPi.GPIO`) that fail on modern Ubuntu releases. This fork updates the codebase to use `rpi-lgpio` and fixes directory structures to work properly on Ubuntu 26.04 and later.
+>
+
+---
+*(Original README text continues below)*
+
 <h1 align="center">
   <img src=".github/argononecase.jpg" alt="Argon Fan Controller" width="256" />
   <br />
-  Argon Fan Controller (Updated for Ubuntu 26.04)
+  Argon Fan Controller
 </h1>
 
 <p align="center"><b>Argon Fan HAT / Argon ONE Case Fan Controller for Ubuntu</b></p>
